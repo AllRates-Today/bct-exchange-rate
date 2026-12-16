@@ -32,30 +32,30 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by Central Bank of Tunisia (the API currently flags this table as stale) — 20 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-15 by Central Bank of Tunisia — 20 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | TND | reference | 0.83408 |
-| BHD | TND | reference | 8.1249 |
-| CAD | TND | reference | 2.1324 |
-| CHF | TND | reference | 3.55738 |
-| CNY | TND | reference | 0.4585 |
-| DKK | TND | reference | 0.44278 |
-| DZD | TND | reference | 0.02207 |
-| EUR | TND | reference | 3.3584 |
-| GBP | TND | reference | 3.9648 |
-| JPY | TND | reference | 0.0190097 |
-| KWD | TND | reference | 9.7587 |
-| LYD | TND | reference | 0.4721 |
-| MAD | TND | reference | 0.30063 |
-| MRU | TND | reference | 0.07499 |
-| NOK | TND | reference | 0.307905 |
-| OMR | TND | reference | 7.9573 |
-| QAR | TND | reference | 0.84026 |
-| SAR | TND | reference | 0.8281 |
-| SEK | TND | reference | 0.29357 |
-| USD | TND | reference | 3.0831 |
+| AED | TND | reference | 0.83814 |
+| BHD | TND | reference | 8.1648 |
+| CAD | TND | reference | 2.1355 |
+| CHF | TND | reference | 3.54585 |
+| CNY | TND | reference | 0.4594 |
+| DKK | TND | reference | 0.442076 |
+| DZD | TND | reference | 0.02203 |
+| EUR | TND | reference | 3.3606 |
+| GBP | TND | reference | 3.947 |
+| JPY | TND | reference | 0.0189949 |
+| KWD | TND | reference | 9.7915 |
+| LYD | TND | reference | 0.472 |
+| MAD | TND | reference | 0.29967 |
+| MRU | TND | reference | 0.07543 |
+| NOK | TND | reference | 0.304691 |
+| OMR | TND | reference | 7.9962 |
+| QAR | TND | reference | 0.84452 |
+| SAR | TND | reference | 0.82041 |
+| SEK | TND | reference | 0.2912 |
+| USD | TND | reference | 3.1044 |
 
 </details>
 
