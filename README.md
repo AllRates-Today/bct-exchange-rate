@@ -32,30 +32,30 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Central Bank of Tunisia — 20 rates. Updated 2026-12-25.</summary>
+<summary>Table as text: published 2026-12-25 by Central Bank of Tunisia — 20 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | TND | reference | 0.84049 |
-| BHD | TND | reference | 8.1877 |
-| CAD | TND | reference | 2.1509 |
-| CHF | TND | reference | 3.57253 |
+| AED | TND | reference | 0.8407 |
+| BHD | TND | reference | 8.1895 |
+| CAD | TND | reference | 2.1503 |
+| CHF | TND | reference | 3.57872 |
 | CNY | TND | reference | 0.4621 |
-| DKK | TND | reference | 0.441843 |
-| DZD | TND | reference | 0.02205 |
-| EUR | TND | reference | 3.3263 |
-| GBP | TND | reference | 3.9463 |
-| JPY | TND | reference | 0.0190609 |
+| DKK | TND | reference | 0.442536 |
+| DZD | TND | reference | 0.0221 |
+| EUR | TND | reference | 3.3255 |
+| GBP | TND | reference | 3.9452 |
+| JPY | TND | reference | 0.0190776 |
 | KWD | TND | reference | 9.883 |
-| LYD | TND | reference | 0.4736 |
-| MAD | TND | reference | 0.29986 |
-| MRU | TND | reference | 0.07587 |
-| NOK | TND | reference | 0.310078 |
-| OMR | TND | reference | 8.0183 |
-| QAR | TND | reference | 0.8469 |
-| SAR | TND | reference | 0.82253 |
-| SEK | TND | reference | 0.29393 |
-| USD | TND | reference | 3.14 |
+| LYD | TND | reference | 0.4741 |
+| MAD | TND | reference | 0.30041 |
+| MRU | TND | reference | 0.07573 |
+| NOK | TND | reference | 0.310574 |
+| OMR | TND | reference | 8.0203 |
+| QAR | TND | reference | 0.84692 |
+| SAR | TND | reference | 0.82267 |
+| SEK | TND | reference | 0.29453 |
+| USD | TND | reference | 3.1396 |
 
 </details>
 
